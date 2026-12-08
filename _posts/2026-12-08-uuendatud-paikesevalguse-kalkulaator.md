@@ -14,7 +14,7 @@ image: "/assets/images/apps/paike2.png"
 
 2018\. aastal arutati meedias kellakeeramisest loobumist. Sellega kaasnes küsimus: kas Eesti peaks jääma püsivalt suve- või talveajale?
 
-Tahtsin ka oma sõna sekka öelda, seega tegin R-i ja Shinyga lihtsa kalkulaatori. Sellega saab arvutada, kas püsiv suve- või talveaeg annaks sulle aasta jooksul rohkem valget aega.
+Tahtsin ka oma sõna sekka öelda, seega tegin R-i ja Shinyga lihtsa kalkulaatori. Sellega saab arvutada, kas püsiv suve- või talveaeg annaks sulle aasta jooksul rohkem valget aega. Tutvustav postitus asub [siin](https://annegrete.ee/blog/2018/11/lopetame-kellakeeramise-kas-sa-voidad-sellest/).
 
 Kasutamine on lihtne: vali 12 linna hulgast endale lähim, sisesta oma tavapärane ärkamis- ja magamaminekuaeg ning vaata tulemusi. Arvutused põhinevad 2018. aasta päikesetõusu- ja päikeseloojanguaegadel.
 
