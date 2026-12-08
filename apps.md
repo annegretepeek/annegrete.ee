@@ -26,7 +26,7 @@ permalink: /rakendused/
 
   <article class="app-card">
     <a href="https://annegrete.ee/paike/" target="_blank" rel="noopener noreferrer">
-      <img src="{{ '/assets/images/apps/paike.png' | relative_url }}" alt="Päikse kalkulaator">
+      <img src="{{ '/assets/images/apps/paike2.png' | relative_url }}" alt="Päikse kalkulaator">
     </a>
     <h3>Päikse kalkulaator</h3>
     <p>Arvuta, kui palju valget aega sa võidad või kaotad, kui lõpetame kellakeeramise.</p>
