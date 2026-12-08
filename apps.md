@@ -25,7 +25,7 @@ permalink: /rakendused/
   </article>
 
   <article class="app-card">
-    <a href="https://annegretemolloka.shinyapps.io/paike/" target="_blank" rel="noopener noreferrer">
+    <a href="https://annegrete.ee/paike/" target="_blank" rel="noopener noreferrer">
       <img src="{{ '/assets/images/apps/paike.png' | relative_url }}" alt="Päikse kalkulaator">
     </a>
     <h3>Päikse kalkulaator</h3>
