@@ -12,7 +12,7 @@ tags:
 image: "/assets/images/apps/paike2.png"
 ---
 
-2018. aastal arutati meedias kellakeeramisest loobumist. Sellega kaasnes küsimus: kas Eesti peaks jääma püsivalt suve- või talveajale?
+2018\. aastal arutati meedias kellakeeramisest loobumist. Sellega kaasnes küsimus: kas Eesti peaks jääma püsivalt suve- või talveajale?
 
 Tahtsin ka oma sõna sekka öelda, seega tegin R-i ja Shinyga lihtsa kalkulaatori. Sellega saab arvutada, kas püsiv suve- või talveaeg annaks sulle aasta jooksul rohkem valget aega.
 
