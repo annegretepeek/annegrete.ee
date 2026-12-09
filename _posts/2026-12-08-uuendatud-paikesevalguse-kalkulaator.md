@@ -22,6 +22,8 @@ Kalkulaatori abil sain kinnitust, et mina toetan suveajale jäämist. Tartus 7.3
 
 Suvel kolisin rakenduse oma serverist shinyapps.io-sse. Nüüd tegin järgmise uuenduse: rakendus töötab tänu shinylive-paketile täielikult brauseris. Eraldi R-serverit pole enam vaja — arvutused tehakse külastaja seadmes.
 
+Rakenduse andmemaht on väike ja andmed on avalikud, mistõttu sobib siin kasutada brauseripõhist lahendust. Brauseris töötamiseks laaditakse andmed kasutaja seadmesse, kus neid saab ka vaadata ja alla laadida. Tundlikke alusandmeid sisaldava rakenduse jaoks selline lahendus ei sobiks, isegi kui neid andmeid rakenduse kasutajaliideses ei kuvata.
+
 Et rakendus laadiks ja töötaks kiiremini, lihtsustasin ka andmeid ja koodi:
 
 - salvestasin ettevalmistatud andmed kompaktsesse RDS-faili;
