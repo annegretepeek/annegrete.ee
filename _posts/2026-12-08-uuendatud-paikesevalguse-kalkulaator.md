@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Uuendatud päikesevalguse kalkulaator"
+title: "Nüüd on päikesevalguse kalkulaator serverivaba"
 date: 2026-12-08
 categories:
   - "eesti-keeles"
